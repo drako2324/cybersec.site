@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Карта профессий, специализаций и обучения в кибербезопасности.">
+  <meta name="theme-color" content="#081421">
+  <title>Кибербезопасность – карта профессий</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-template="home">
+  <header class="site-header">
+    <a class="brand" href="index.html">КБ <span>Путеводитель</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Меню
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="page.html?view=professions">Профессии</a>
+        <a href="page.html?view=roadmap">План обучения</a>
+        <a href="page.html?view=resources">Ресурсы</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <span>Учебный путеводитель по кибербезопасности</span>
+    <span>Не заменяет требования вузов и работодателей</span>
+  </footer>
+</body>
+</html>
